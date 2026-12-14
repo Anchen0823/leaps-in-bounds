@@ -125,13 +125,13 @@ cage:
     wikipedia_en: Cage_(graph_theory)
   display_type: grid
   display_rows: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
-  display_columns: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  display_columns: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
   representative_image: cage-3-8
   id_template: "cage-{k}-{g}"
   name_template: "Cage order $n({k},{g})$"
   description_template: "The order of a $({k},{g})$-cage, a ${k}$-regular graph of girth ${g}$ with the fewest possible vertices."
   parameters: [k, g]
-  parameter_values: [[[3, 20], [3, 16]], [3, 17]]
+  parameter_values: [[[3, 20], [3, 16]]]
   added_by: daniel-munro
 
 debruijn-newman:
@@ -236,7 +236,7 @@ circle-in-equilateral:
   name_template: "Packing ${n}$ unit circles in an equilateral triangle"
   description_template: "The side length of the smallest equilateral triangle into which ${n}$ unit circles (of radius 1) can be packed."
   parameters: [n]
-  parameter_values: [[[1, 15]]]
+  parameter_values: [[[1, 27]]]
   added_by: daniel-munro
 
 circle-in-circle:
@@ -775,3 +775,35 @@ zarankiewicz:
   parameters: [n, t]
   parameter_values: [[[3, 40], 2], [[4, 30], 3], [[5, 18], 4], [[6, 18], 5]]
   added_by: pinetail-a
+
+sphere-packing:
+  name: "Sphere packing densities"
+  description: "The sphere packing density $\\Delta_n$ of $\\mathbb{R}^n$ is the supremum over all packings of congruent Euclidean balls with pairwise disjoint interiors of the fraction of $\\mathbb{R}^n$ covered by the balls. Exact values are known only for $n = 1, 2, 3, 8,$ and $24$: $\\Delta_1 = 1$, $\\Delta_2 = \\pi / \\sqrt{12}$ (Thue and Fejes Tóth), $\\Delta_3 = \\pi / \\sqrt{18}$ (Hales), $\\Delta_8 = \\pi^4 / 384$ (Viazovska), and $\\Delta_{24} = \\pi^{12} / 12!$ (Cohn, Kumar, Miller, Radchenko, and Viazovska). Lower bounds come from lattice and periodic nonlattice constructions, and upper bounds from simplex packing bounds, linear programming, semidefinite programming, and Voronoi cell decomposition. The table tracks dimensions $1 \\le n \\le 24$, following Henry Cohn's table of sphere packing density bounds."
+  external_ids:
+    mathworld: SpherePacking
+    msc: 52C17
+    wikipedia_en: Sphere_packing
+  display_type: sequence
+  representative_image: sphere-packing-3
+  id_template: "sphere-packing-{n}"
+  name_template: "Sphere packing density in $\\mathbb{{R}}^{{{n}}}$"
+  description_template: "The supremum of the fraction of $\\mathbb{{R}}^{{{n}}}$ that can be covered by congruent Euclidean balls with pairwise disjoint interiors."
+  parameters: [n]
+  parameter_values: [[[1, 24]]]
+  added_by: ramuza0113-sketch
+
+admissible-tuple:
+  name: "Narrow admissible tuples"
+  description: "A set of integers is admissible if, for every prime $p$, it misses at least one residue class modulo $p$. Only primes $p \\le k$ matter for a set of $k$ integers. $H(k)$ is the smallest diameter, the difference between the largest and smallest elements, of an admissible set of $k$ integers. The prime $k$-tuples conjecture says that every admissible set occurs infinitely often as a pattern of primes $n + h_1, \\ldots, n + h_k$, so $H(k)$ would be the narrowest window that holds $k$ primes infinitely often. Zhang, Maynard and the Polymath8 project proved that some admissible $k$-tuple contains at least two primes infinitely often for each $k$ above an explicit threshold, so that $\\liminf (p_{n+1} - p_n) \\le H(k)$, giving $246 = H(50)$ as the current bound on gaps between primes that occur infinitely often. Upper bounds come from constructions, by sieving and local optimization, and lower bounds from exhaustive search, for $k \\le 342$, and from sieve inequalities. Of the solved cases, only $k = 50$ and $k = 105$ are listed, which Polymath8b and Maynard used to bound prime gaps by 246 and 600."
+  external_ids:
+    mathworld: PrimeConstellation
+    msc: 11N05
+    oeis: A008407
+    wikipedia_en: Prime_k-tuple
+  display_type: sequence
+  id_template: "admissible-tuple-{k}"
+  name_template: "Narrowest admissible ${k}$-tuple $H({k})$"
+  description_template: "The smallest diameter of a set of ${k}$ integers that misses at least one residue class modulo every prime."
+  parameters: [k]
+  parameter_values: [[50], [105], [[343, 400]], [632], [1000], [1783], [2000], [5000]]
+  added_by: daniel-munro

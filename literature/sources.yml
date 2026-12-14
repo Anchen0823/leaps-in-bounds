@@ -2432,22 +2432,23 @@ tan-2018:
 # Circle in equilateral triangle
 
 milano-1987:
-  string: "Milano in 1987"
+  string: "R. Milano, Configurations optimales de disques dans un polygone régulier, Mémoire de Licence, Université Libre de Bruxelles, 1987."
   date: "1987"
+  notes: "Melissen and Schuur (1995), p. 334 and reference [20] on p. 341, credit Milano with the equilateral-triangle cases through six points and give this reference. The thesis itself was not consulted."
   added_by: daniel-munro
 
 oler-groemer-1961:
   string: "Groemer, H. (1960). Über die Einlagerung von Kreisen in einen konvexen Bereich. Math. Z., 73, 285-294; Oler, N. (1961). A finite packing problem. Canad. Math. Bull., 4, 153-155."
   date: "1961-05"
   doi: "https://doi.org/10.4153/CMB-1961-018-7"
-  notes: "Oler's inequality: a compact convex set X holds at most (2/sqrt(3)) A(X) + P(X)/2 + 1 points at mutual distance at least 1. Applied to the centers of n unit circles in a square of side s, which lie in a square of side s - 2 at mutual distance at least 2, it gives n <= (2/sqrt(3)) t^2 + 2t + 1 for t = (s - 2)/2, so s(34) >= 11.0991 and s(35) >= 11.2579 (not stated as such). For the equilateral triangle, Oler (pp. 153-154) shows that a triangle of side n holds at most (n+1)(n+2)/2 points at mutual distance at least 1, with equality for the triangular lattice; the packings of 5, 9 and 14 circles used for circles in an equilateral triangle are these lattice packings with one point removed (not stated as such)."
+  notes: "Oler's inequality: a compact convex set X holds at most (2/sqrt(3)) A(X) + P(X)/2 + 1 points at mutual distance at least 1. Applied to the centers of n unit circles in a square of side s, which lie in a square of side s - 2 at mutual distance at least 2, it gives n <= (2/sqrt(3)) t^2 + 2t + 1 for t = (s - 2)/2, so s(34) >= 11.0991 and s(35) >= 11.2579 (not stated as such). For the equilateral triangle, Oler (pp. 153-154) shows that a triangle of side n holds at most (n+1)(n+2)/2 points at mutual distance at least 1, with equality for the triangular lattice; the packings of 5, 9, 14, 20 and 27 circles in an equilateral triangle use the lattice with one point removed. For unit disks in a triangle of side s, the centers scaled by 1/2 lie in a triangle of side t = (s - 2 sqrt(3))/2. Thus 2n <= t^2 + 3t + 2, giving s >= sqrt(8n+1) - 3 + 2 sqrt(3) for n = 16 through 20 and 22 through 27, and s = 10 + 2 sqrt(3) for the triangular number 21. Removing sites from the 21-point triangular array gives s <= 10 + 2 sqrt(3) for n = 16 through 20, and from the 28-point array s <= 12 + 2 sqrt(3) for n = 22 through 26. These applications are not stated separately."
   added_by: daniel-munro
 
 melissen-1993:
   string: "Melissen, H. (1993). Densest packings of congruent circles in an equilateral triangle. The American Mathematical Monthly, 100(10), 916-925."
   date: "1993-12"
   doi: "https://doi.org/10.2307/2324212"
-  notes: "Figure 2 and Table 1 give packings for n = 2 to 15, 17 and 19, and Section 2 proves them optimal for n = 2 to 10 and 12 (with an alternative proof for the triangular numbers). The n = 11 packing is shown and not marked conjectural, but its proof is deferred to a separate paper (melissen-1994a); n = 13, 14, 17 and 19 are marked conjectured. It says that before it only the triangular numbers had been treated in the literature (Oler 1961; Croft, Falconer and Guy 1991), and doesn't cite Milano."
+  notes: "Figure 2 and Table 1 give packings for n = 2 to 15, 17 and 19, and Section 2 proves them optimal for n = 2 to 10 and 12 (with an alternative proof for the triangular numbers). The n = 11 packing is shown and not marked conjectural, but its proof is deferred to a separate paper (melissen-1994a); n = 13, 14, 17 and 19 are marked conjectured. It says that before it only the triangular numbers had been treated in the literature (Oler 1961; Croft, Falconer and Guy 1991), and doesn't cite Milano. For n = 19, Table 1 gives separation d = 0.200321... in a unit triangle. Converting the printed digits by s = 2/d + 2 sqrt(3) gives about 13.4481 for unit disks. Deleting one disk from the 17- and 19-disk arrangements gives upper bounds for 16 and 18, respectively."
   added_by: daniel-munro
 
 melissen-1994a:
@@ -2456,18 +2457,27 @@ melissen-1994a:
   doi: "https://doi.org/10.1007/bf01876040"
   added_by: daniel-munro
 
+melissen-schuur-1995:
+  string: "J. B. M. Melissen and P. C. Schuur, Packing 16, 17 or 18 circles in an equilateral triangle, Discrete Mathematics 145 (1995), 333–342."
+  date: "1995-10-13"
+  doi: "https://doi.org/10.1016/0012-365X(95)90139-C"
+  url: "https://ris.utwente.nl/ws/portalfiles/portal/6509759/Melissen95packing.pdf"
+  notes: "Sections 2 and 4 give the arrangements in Figures 1 and 3(a) with separations d = 0.216227269... and 0.203465240... for 16 and 18 points in a unit triangle. Converting the printed digits by s = 2/d + 2 sqrt(3) gives about 12.7136288 and 13.2937905 for unit disks. Section 3 and Figure 2 give three arrangements attaining the separation for 17 points listed in Melissen (1993), Table 1. The packing in Figure 2(a) has a movable point. Optimality is conjectured. The journal received the paper in March 1992."
+  added_by: seshat1789
+
 graham-lubachevsky-1995:
   string: "R. L. Graham, B. D. Lubachevsky, Dense packings of equal disks in an equilateral triangle: from 22 to 34 and beyond, Electronic Journal of Combinatorics 2 (1995) #A1, arXiv:math/0406252."
   date: "1995"
   url: "https://arxiv.org/abs/math/0406252"
   doi: "https://doi.org/10.37236/1223"
-  notes: "Introduction: Oler (1961) proved the triangular-number cases; the only other n with known optimal packings were 2, 4, 5, 7, 8, 9, 11 and 12, citing Melissen (1993, 1994). Gives conjectured packings for 22 to 34 circles, beyond this site's range."
+  notes: "Introduction: Oler (1961) proved the triangular-number cases; the only other n with known optimal packings were 2, 4, 5, 7, 8, 9, 11 and 12, citing Melissen (1993, 1994). Section 2 reports numerical tests for n = 27 consistent with deleting one disk from the triangular packing of 28. The paper treats optimality for that case as conjectural. Figures 2.2 (t18a) and 5.11 (t19a) give d = 0.203465240539124 and 0.200321458983439 for the known constructions. The corresponding upper entries use these extra digits in s = 2/d + 2 sqrt(3), with the original arrangements credited to Melissen and Schuur (1995) and Melissen (1993). Figures 3.1 to 3.5 give the best packings found for 22 to 26 disks (t22a to t26a), with d = 0.179396908611866, 0.175153309170525, 0.174457630187010, 0.169065874417891 and 0.166738399395271, where d is measured in units of the side of the triangle containing the centers; s = 2/d + 2 sqrt(3) converts these to unit disks. Optimality is conjectured."
   added_by: daniel-munro
 
 payan-1997:
   string: "Payan, C. (1997). Empilement de cercles égaux dans un triangle équilatéral. À propos d'une conjecture d'Erdős-Oler. Discrete Mathematics, 165-166, 555-565."
   date: "1997-03"
   doi: "https://doi.org/10.1016/S0012-365X(96)00201-4"
+  notes: "The abstract gives the 14-disk result and states that the proof extends to 20 disks. The 20-disk row credits this published announcement. The details of the extension have not been checked in the paper."
   added_by: daniel-munro
 
 # Minimal superpermutations
@@ -9664,6 +9674,289 @@ erdosproblems-36:
   date: "2026-01-23"
   url: "https://www.erdosproblems.com/36"
   notes: "Gives 0.379005 < c < 0.380876 (White; TTT-Discover), with Erdős's 1/2 and Scherk's 1 - 1/√2. Lists proof claims by Liam Price (0.38055470, 2026-07-20) and Drynshock (0.3805634, 2026-09-19)."
+  added_by: daniel-munro
+
+cohn-sphere-packing:
+  string: "H. Cohn, Table of sphere packing density bounds, https://cohn.mit.edu/sphere-packing/ (retrieved 2026-12-13); archived at MIT DSpace, https://dspace.mit.edu/handle/1721.1/153311."
+  date: "2026-12-13"
+  url: "https://dspace.mit.edu/handle/1721.1/153311"
+  added_by: ramuza0113-sketch
+
+lagrange-1773:
+  string: "J.-L. Lagrange, Recherches d'arithmétique, Nouveaux Mémoires de l'Académie Royale des Sciences et Belles-Lettres de Berlin (1773) 265-312."
+  date: "1773"
+  added_by: ramuza0113-sketch
+
+gauss-1831:
+  string: "C. F. Gauss, Untersuchungen über die Eigenschaften der positiven ternären quadratischen Formen von Ludwig August Seeber, Göttingische gelehrte Anzeigen (1831), no. 108, 1065-1077."
+  date: "1831"
+  added_by: ramuza0113-sketch
+
+korkine-zolotareff-1872:
+  string: "A. Korkine and G. Zolotareff, Sur les formes quadratiques positives quaternaires, Mathematische Annalen 5 (1872) 581-583."
+  date: "1872"
+  doi: "https://doi.org/10.1007/BF01442912"
+  added_by: ramuza0113-sketch
+
+fejes-toth-1940:
+  string: "L. Fejes Tóth (as L. Fejes), Über einen geometrischen Satz, Mathematische Zeitschrift 46 (1940) 83-85."
+  date: "1940"
+  doi: "https://doi.org/10.1007/BF01181430"
+  notes: "Gives a complete proof of Δ₂ = π/√12 following Thue's 1892 and 1910 papers."
+  added_by: ramuza0113-sketch
+
+chaundy-1946:
+  string: "T. W. Chaundy, The arithmetic minima of positive quadratic forms (I), Quarterly Journal of Mathematics, Oxford Series 17 (1946) 166-192."
+  date: "1946"
+  doi: "https://doi.org/10.1093/qmath/os-17.1.166"
+  added_by: ramuza0113-sketch
+
+rogers-1958:
+  string: "C. A. Rogers, The packing of equal spheres, Proceedings of the London Mathematical Society (3) 8 (1958) 609-620."
+  date: "1958"
+  doi: "https://doi.org/10.1112/plms/s3-8.4.609"
+  notes: "Density values are converted via vol(B₁ⁿ)·δ from the 5-digit center-density table of Rogers' simplex bound in Table 1 of Cohn and Elkies (arXiv:math/0110009)."
+  added_by: ramuza0113-sketch
+
+barnes-1959:
+  string: "E. S. Barnes, The construction of perfect and extreme forms II, Acta Arithmetica 5 (1959) 205-222."
+  date: "1959"
+  added_by: ramuza0113-sketch
+
+conway-sloane-1996:
+  string: "J. H. Conway and N. J. A. Sloane, The antipode construction for sphere packings, Inventiones Mathematicae 123 (1996) 309-313."
+  date: "1996"
+  doi: "https://doi.org/10.1007/s002220050028"
+  added_by: ramuza0113-sketch
+
+bierbrauer-edel-2000:
+  string: "J. Bierbrauer and Y. Edel, Dense sphere packings from new codes, Journal of Algebraic Combinatorics 11 (2000) 95-100."
+  date: "2000"
+  doi: "https://doi.org/10.1023/A:1008733715001"
+  added_by: ramuza0113-sketch
+
+hales-2005:
+  string: "T. C. Hales, A proof of the Kepler conjecture, Annals of Mathematics (2) 162 (2005) 1065-1185 (preprint series announced 1998, arXiv:math/9811078; formal proof by T. Hales et al., Forum of Mathematics, Pi 5 (2017) e2, arXiv:1501.02155)."
+  date: "1998-11-11"
+  url: "https://arxiv.org/abs/math/9811078"
+  doi: "https://doi.org/10.4007/annals.2005.162.1065"
+  added_by: ramuza0113-sketch
+
+cohn-elkies-2003:
+  string: "H. Cohn and N. Elkies, New upper bounds on sphere packings I, Annals of Mathematics (2) 157 (2003) 689-714, arXiv:math/0110009."
+  date: "2001-10-02"
+  url: "https://arxiv.org/abs/math/0110009"
+  doi: "https://doi.org/10.4007/annals.2003.157.689"
+  notes: "Density values are converted via vol(B₁ⁿ)·δ from the 5-decimal center-density upper bounds in Table 1."
+  added_by: ramuza0113-sketch
+
+de-laat-oliveira-vallentin-2014:
+  string: "D. de Laat, F. M. de Oliveira Filho and F. Vallentin, Upper bounds for packings of spheres of several radii, Forum of Mathematics, Sigma 2 (2014) e23, arXiv:1206.2608."
+  date: "2012-06-12"
+  url: "https://arxiv.org/abs/1206.2608"
+  doi: "https://doi.org/10.1017/fms.2014.24"
+  added_by: ramuza0113-sketch
+
+viazovska-2017:
+  string: "M. S. Viazovska, The sphere packing problem in dimension 8, Annals of Mathematics (2) 185 (2017) 991-1015, arXiv:1603.04246."
+  date: "2016-03-14"
+  url: "https://arxiv.org/abs/1603.04246"
+  doi: "https://doi.org/10.4007/annals.2017.185.3.7"
+  added_by: ramuza0113-sketch
+
+cohn-et-al-2017:
+  string: "H. Cohn, A. Kumar, S. D. Miller, D. Radchenko and M. Viazovska, The sphere packing problem in dimension 24, Annals of Mathematics (2) 185 (2017) 1017-1033, arXiv:1603.06518."
+  date: "2016-03-21"
+  url: "https://arxiv.org/abs/1603.06518"
+  doi: "https://doi.org/10.4007/annals.2017.185.3.8"
+  added_by: ramuza0113-sketch
+
+afkhami-jeddi-et-al-2020:
+  string: "N. Afkhami-Jeddi, H. Cohn, T. Hartman, D. de Laat and A. Tajdini, High-dimensional sphere packing and the modular bootstrap, Journal of High Energy Physics (2020), no. 12, 066, arXiv:2006.02560."
+  date: "2020-06-04"
+  url: "https://arxiv.org/abs/2006.02560"
+  doi: "https://doi.org/10.1007/JHEP12(2020)066"
+  added_by: ramuza0113-sketch
+
+cohn-de-laat-salmon-2022:
+  string: "H. Cohn, D. de Laat and A. Salmon, Three-point bounds for sphere packing, arXiv:2206.15373."
+  date: "2022-06-30"
+  url: "https://arxiv.org/abs/2206.15373"
+  added_by: ramuza0113-sketch
+
+chen-et-al-2025:
+  string: "R. Chen, J. Hu, B. Li, L. Wang and T. Wu, New sphere packings from the antipode construction, arXiv:2505.02394."
+  date: "2025-05-05"
+  url: "https://arxiv.org/abs/2505.02394"
+  added_by: ramuza0113-sketch
+
+tutunov-et-al-2025:
+  string: "R. Tutunov, A. Maraval, A. Grosnit, X. Li, J. Wang and H. Bou-Ammar, Model-based and sample-efficient AI-assisted math discovery in sphere packing, arXiv:2512.04829."
+  date: "2025-12-04"
+  url: "https://arxiv.org/abs/2512.04829"
+  notes: "In Table 1, the n = 5 entry prints 0.5122645 (0.512\\textcolor{blue}{\\textbf{2645}}), duplicating the third decimal digit of Cohn, de Laat, and Salmon's 0.51264513; that row is omitted."
+  added_by: ramuza0113-sketch
+
+kravatskiy-2026-dim14:
+  string: "A. Kravatskiy, Periodic nonlattice Hamming-Witt triangular stack in dimension 14 (center density 25/(384√3)), SpherePackings GitHub repository, November 2026."
+  date: "2026-11-26"
+  url: "https://github.com/alexlegeartis/SpherePackings"
+  added_by: ramuza0113-sketch
+
+cohn-2026-11-27:
+  string: "H. Cohn, 11-dimensional periodic nonlattice sphere packing of center density 577/2¹⁴ (dated 2026-11-27, obtained by modifying a construction of A. Kravatskiy), archived at MIT DSpace hdl:1721.1/153311."
+  date: "2026-11-27"
+  url: "https://dspace.mit.edu/handle/1721.1/153311"
+  added_by: ramuza0113-sketch
+
+kravatskiy-2026-voronoi:
+  string: "A. Kravatskiy, Ridge-weighted and penultimate Voronoi flag exterior upper bounds in dimensions 4 to 7 (2026-12-02), SpherePackings GitHub repository."
+  date: "2026-12-02"
+  url: "https://github.com/alexlegeartis/SpherePackings"
+  added_by: ramuza0113-sketch
+
+kravatskiy-2026-cyclic:
+  string: "A. Kravatskiy, A compact cyclic kernel for unrestricted sphere packing (compact_profiles_20261212, 2026-12-12), SpherePackings GitHub repository."
+  date: "2026-12-12"
+  url: "https://github.com/alexlegeartis/SpherePackings/tree/main/research/compact_profiles_20261212"
+  added_by: ramuza0113-sketch
+
+hashimoto-2026-sphere-packing:
+  string: "K. Hashimoto, Dimensionless Rational Reductions, Facial Reduction, Coupled Voronoi Exterior Bounds, and Multi-Kernel Cyclic Three-Point Certificates for Sphere Packing, Zenodo preprint (v1.0.1, 2026-12-13), doi:10.5281/zenodo.25161938."
+  date: "2026-12-13"
+  url: "https://github.com/ramuza0113-sketch/sphere-packing-3pt-lean4"
+  doi: "https://doi.org/10.5281/zenodo.25161938"
+  added_by: ramuza0113-sketch
+
+sutherland-narrow-admissible-tuples:
+  string: "A. V. Sutherland, Narrow admissible tuples: bounds on H(k), database of the narrowest known admissible k-tuples for k ≤ 5000 (MIT, started for Polymath8 in 2013; retrieved 2026-12-13)."
+  date: "2026-12-13"
+  url: "https://math.mit.edu/~primegaps/"
+  notes: "Gives one tuple per k, with the submitter and a date, which is 2013-06-27 for every tuple imported from Engelsma's tables, so it doesn't date earlier records. Calls H(2), H(3) and H(4) classical and marks k ≤ 342 optimal."
+  added_by: daniel-munro
+
+oeis-a008407-admissible:
+  string: "OEIS A008407: Minimal difference s(n) between beginning and end of n consecutive large primes (n-tuplet) permitted by divisibility considerations (retrieved 2026-12-13)."
+  date: "2026-12-13"
+  url: "https://oeis.org/A008407"
+  notes: "Its b-file lists H(k) for k ≤ 342, from Engelsma's exhaustive search."
+  added_by: daniel-munro
+
+smith-1957:
+  string: "H. F. Smith, On a generalization of the prime pair problem, Mathematical Tables and Other Aids to Computation 11 (1957) 249–254."
+  date: "1957"
+  doi: "https://doi.org/10.1090/S0025-5718-1957-0094314-8"
+  notes: "Table I gives Δn = H(n) for n ≤ 26, with the narrowest admissible patterns. The lower bounds are proved by assigning prime factors to the terms in every possible way, and the patterns give the upper bounds. Smith proves only for n < 10 that actual primes attain them, which isn't needed for H(n). Leech (Groups of primes having maximum density, MTAC 12 (1958) 144–145, received 1955) gives the maximum densities for n ≤ 11, and notes that Smith published some of the results first."
+  added_by: daniel-munro
+
+clark-jarvis-2001:
+  string: "D. A. Clark and N. C. Jarvis, Dense admissible sequences, Mathematics of Computation 70 (2001) 1713–1718."
+  date: "2001-03-22"
+  doi: "https://doi.org/10.1090/S0025-5718-01-01348-5"
+  notes: "Table 1 lists ρ*(x), the most elements of an admissible sequence in an interval of length x, for x ≤ 1050, which gives H(k) for k ≤ 171, beyond Smith's k ≤ 26 (H(k + 1) is the x listed for ρ*(x) = k). Received 5 August 1996, published electronically 22 March 2001; the computation is from Jarvis's 1996 master's thesis (Brigham Young University), which wasn't read."
+  added_by: daniel-munro
+
+engelsma-2003-k-tuples:
+  string: "T. J. Engelsma, K-Tuples: findings using an exhaustive search (web page, opertech.com, last updated 15 October 2003; Internet Archive snapshot of 2003-10-15)."
+  date: "2003-10-15"
+  url: "https://web.archive.org/web/20031015213448/http://www.opertech.com/primes/k-tuples.html"
+  notes: "Lists the minimum width w = H(k) + 1 for every k ≤ 330, with all min-width k-tuples identified by exhaustive search for k ≤ 305, and the widths of tuples found so far for 306 ≤ k ≤ 330. The earliest archived version of the page; for k ≤ 171 the exact values were already in Clark and Jarvis (2001). Engelsma's exhaustive search is unpublished, but Polymath8a (arXiv:1402.0811v1, Section 3.8) relies on it and OEIS A008407 lists it."
+  added_by: daniel-munro
+
+engelsma-2006-k-tuples:
+  string: "T. J. Engelsma, K-tuple summary table, as of 10 August 2006 (opertech.com/primes/summary.txt; Internet Archive snapshot of 2006-08-13)."
+  date: "2006-08-10"
+  url: "https://web.archive.org/web/20060813083137/http://www.opertech.com/primes/summary.txt"
+  notes: "For each width w up to 41741, the largest k known to fit and the first width found for each k, which gives H(k) ≤ w - 1 for every k ≤ 4505. The earliest archived version of the table."
+  added_by: daniel-munro
+
+engelsma-2006b-k-tuples:
+  string: "T. J. Engelsma, K-tuple summary table, as of 4 October 2006 (opertech.com/primes/summary.txt; Internet Archive snapshot of 2006-10-16)."
+  date: "2006-10-04"
+  url: "https://web.archive.org/web/20061016200322/http://www.opertech.com/primes/summary.txt"
+  added_by: daniel-munro
+
+engelsma-2008-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 8 October 2008, 'Completed exhaustive search thru 2203' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2008-10-08"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "Exhaustive search through width 2203 settles H(k) for k ≤ 325 (H(325) = 2200). The update history begins in December 2005 and doesn't say when the search passed widths below 2203, so the k for which this date is late aren't known."
+  added_by: daniel-munro
+
+engelsma-2009a-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 7 January 2009, 'Completed exhaustive search thru 2263' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2009-01-07"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "Settles H(k) for k ≤ 334 (H(334) = 2262)."
+  added_by: daniel-munro
+
+engelsma-2009b-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 1 February 2009, 'Completed exhaustive search thru 2303' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2009-02-01"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "Settles H(k) for k ≤ 339 (H(339) = 2300)."
+  added_by: daniel-munro
+
+engelsma-2009c-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 7 February 2009, 'Completed exhaustive search thru 2311' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2009-02-07"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "Settles H(340) = 2310."
+  added_by: daniel-munro
+
+engelsma-2009d-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 1 May 2009, 'Raised lower bound from 2405 to 2529' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2009-05-01"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "The home page states that π(x + 2529) - π(x) = π(2529) = 369 is verified as the maximum density, so no 370 admissible integers lie within a width of 2529. Polymath8a (arXiv:1402.0811v1, Section 3.9.2) states the resulting bound as Engelsma's H(370) ≥ 2530."
+  added_by: daniel-munro
+
+engelsma-2009e-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns, update history: 2 June 2009, 'Added width of 2655 to verified widths' (opertech.com/primes/updates.html; Internet Archive)."
+  date: "2009-06-02"
+  url: "https://web.archive.org/web/2019/http://www.opertech.com/primes/updates.html"
+  notes: "Verifies π(x + 2655) - π(x) = π(2655) = 384 as the maximum density. Polymath8a (arXiv:1402.0811v1, Section 3.9.2) states the resulting bound as Engelsma's H(385) ≥ 2656."
+  added_by: daniel-munro
+
+engelsma-2009f-k-tuples:
+  string: "T. J. Engelsma, K-tuple Permissible Patterns (web page, opertech.com, last updated 12 September 2009; Internet Archive), with its summary table as of 12 September 2009."
+  date: "2009-09-12"
+  url: "https://web.archive.org/web/20101129054201/http://www.opertech.com/primes/k-tuples.html"
+  notes: "Exhaustive search through width 2331 identifies all minimum-width k-tuples for k ≤ 342 (H(342) = 2328). The summary table of the same date (https://web.archive.org/web/20091121181745/http://www.opertech.com/primes/summary.txt) gives H(1000) ≤ 7802. The update history says the exhaustive search reached width 2331 on 12 September 2009."
+  added_by: daniel-munro
+
+sutherland-2013-admissible-5000:
+  string: "A. V. Sutherland, admissible 5000-tuple of diameter 46806, in Narrow admissible tuples: bounds on H(k) (MIT database, entry dated 2013-07-02)."
+  date: "2013-07-02"
+  url: "https://math.mit.edu/~primegaps/tuples/admissible_5000_46806.txt"
+  added_by: daniel-munro
+
+sutherland-2013-admissible-1783:
+  string: "A. V. Sutherland, admissible 1783-tuple of diameter 14950, Polymath8 (2013-08-17), recorded in the Polymath wiki's Timeline of prime gap bounds."
+  date: "2013-08-17"
+  url: "https://web.archive.org/web/20210715221328/http://michaelnielsen.org/polymath1/index.php?title=Timeline_of_prime_gap_bounds"
+  notes: "The tuple is at https://math.mit.edu/~primegaps/tuples/admissible_1783_14950.txt, whose database entry carries the import date 2013-06-27."
+  added_by: daniel-munro
+
+polymath-wiki-narrow-tuples-2013:
+  string: "Polymath wiki, Finding narrow admissible tuples, revision of 2 September 2013 (Benchmarks tables; Internet Archive)."
+  date: "2013-09-02"
+  url: "https://web.archive.org/web/20130902134036/http://michaelnielsen.org/polymath1/index.php?title=Finding_narrow_admissible_tuples"
+  notes: "Lower bounds by partitioning (k = 632 and 1000) and by inclusion-exclusion with exhaustive sieving (k = 1783, 2000 and 5000), computed by Polymath8 participants. Unchanged in the page's last revision (12 July 2015). The bounds for k = 632, 1000 and 1783 are also stated in Polymath8a (arXiv:1402.0811v1, Table 6 and Section 3.9.2)."
+  added_by: daniel-munro
+
+sutherland-partition-bounds:
+  string: "A. V. Sutherland, Lower bounds on H(k) for 342 < k ≤ 4,000,000 by partitioning (partition_bounds_342_plus_4000000.txt, MIT), linked from the Polymath wiki's Finding narrow admissible tuples page from its revision of 2 September 2013."
+  date: "2013-09-02"
+  url: "https://math.mit.edu/~drew/partition_bounds_342_plus_4000000.txt"
+  notes: "Read in its current version (retrieved 2026-12-13); the earliest Internet Archive copy is from 2019. Dated by the wiki revision that links it. Its entries for k = 343 (2330) and k = 1000 (6806) are below the bounds Polymath8a gives in February 2014 (2334 and 6810), consistent with that date. Computed by the partition method of Polymath8a (arXiv:1402.0811v1, Section 3.9.2), from Engelsma's exact values."
+  added_by: daniel-munro
+
+polymath-2014-zhang-v1:
+  string: "D.H.J. Polymath, New equidistribution estimates of Zhang type, and bounded gaps between primes, arXiv:1402.0811v1 (2014); Algebra & Number Theory 8 (2014) 2067–2199."
+  date: "2014-02-04"
+  url: "https://arxiv.org/abs/1402.0811v1"
+  notes: "Section 3 on narrow admissible tuples is in arXiv v1. Section 3.9.2 derives H(343) ≥ 2334 by a case analysis of Engelsma's 16 optimal 342-tuples."
   added_by: daniel-munro
 
 xu-2026-book-ramsey:

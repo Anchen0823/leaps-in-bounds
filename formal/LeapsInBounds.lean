@@ -1,5 +1,6 @@
 module
 
+public import LeapsInBounds.Statements.AdmissibleTuple
 public import LeapsInBounds.Statements.BinaryCode
 public import LeapsInBounds.Statements.BookRamsey
 public import LeapsInBounds.Statements.BusyBeaver
@@ -33,6 +34,7 @@ public import LeapsInBounds.Statements.RectilinearCrossing
 public import LeapsInBounds.Statements.Schur
 public import LeapsInBounds.Statements.SnakeInTheBox
 public import LeapsInBounds.Statements.SortingNetwork
+public import LeapsInBounds.Statements.SpherePacking
 public import LeapsInBounds.Statements.SphericalCovering
 public import LeapsInBounds.Statements.SquarePacking
 public import LeapsInBounds.Statements.Superpermutation

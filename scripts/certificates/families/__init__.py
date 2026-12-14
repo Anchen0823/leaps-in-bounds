@@ -12,6 +12,7 @@ from ..errors import CertificateError
 from ..family import Family
 from ..generator import GeneratorOutput, generated_witness
 from . import (
+    admissible_tuple,
     binary_code,
     book_ramsey,
     busy_beaver,
@@ -44,6 +45,7 @@ from . import (
     schur,
     snake_in_the_box,
     sorting_network,
+    sphere_packing,
     spherical_covering,
     square_packing,
     superpermutation,
@@ -85,6 +87,7 @@ FAMILIES: dict[str, Family] = {
     **debruijn_newman.FAMILIES,
     **tammes.FAMILIES,
     **spherical_covering.FAMILIES,
+    **sphere_packing.FAMILIES,
     **heilbronn.FAMILIES,
     **moving_sofa.FAMILIES,
     **lebesgue_cover.FAMILIES,
@@ -96,6 +99,7 @@ FAMILIES: dict[str, Family] = {
     **ternary_covering_code.FAMILIES,
     **nonoverlapping_code.FAMILIES,
     **zarankiewicz.FAMILIES,
+    **admissible_tuple.FAMILIES,
 }
 
 
