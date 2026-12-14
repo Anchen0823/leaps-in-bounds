@@ -6,7 +6,7 @@ lean:
   url: https://github.com/Anchen-AI4Math/book-ramsey/blob/88ad94d852b64e487ea933195f3806800ad56da0/LeapsInBounds/Proofs/Book310/Solution.lean
   theorem: Review.bookUpper
 attestation:
-  by: Anchen0823 (author-side check run by Codex)
+  by: Anchen0823
   checker: https://github.com/daniel-munro/leaps-in-bounds/blob/08b56cc03341816eb268e1358915c17fce95bf9b/scripts/check_lean.lean
   evidence: https://github.com/Anchen-AI4Math/book-ramsey/blob/88ad94d852b64e487ea933195f3806800ad56da0/replays/book-ramsey-3-10.json
   command: lake exe cache get && python3 -B replays/check.py
